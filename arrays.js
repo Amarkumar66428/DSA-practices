@@ -26,7 +26,7 @@ let bat = [1, 2, 3, 4];
 
 // remove at any specific position
 bat.splice(2, 0);
-console.log("bat", bat);
+console.log("bat", bat); 
 
 // it provides the total number of element present in a array
 let f = a.length;
