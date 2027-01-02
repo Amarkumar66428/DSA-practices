@@ -2,6 +2,8 @@ function rotateByK(arr, k){
     let n = arr.length
 
     if(n === 0) return arr
+
+    k = k % n
     function reverse(start, last){
         while(start < last){
             [arr[start], arr[last]] = [arr[last], arr[start]]
@@ -18,4 +20,4 @@ function rotateByK(arr, k){
     return arr
 }
 
-console.log(rotateByK([1, 2, 3, 4, 5, 6, 7], 3));
+console.log(rotateByK([1, 2, 3, 4, 5, 6, 7], 9));
